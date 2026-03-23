@@ -77,8 +77,8 @@ export const CONSUMPTION_RANGES = [
 ];
 
 export const STOCK_RANGES = [
-  { value: '0-50' as const, label: '0-50 Adet', badge: 'Az Stok' },
-  { value: '50-100' as const, label: '50-100 Adet', badge: 'Orta Stok' },
-  { value: '100-150' as const, label: '100-150 Adet', badge: 'İyi Stok' },
-  { value: '150-200' as const, label: '150-200 Adet', badge: 'Yüksek Stok' },
+  { value: '0-200' as const, label: '0-200 Adet', badge: 'Az Stok' },
+  { value: '200-500' as const, label: '200-500 Adet', badge: 'Orta Stok' },
+  { value: '500-1000' as const, label: '500-1000 Adet', badge: 'İyi Stok' },
+  { value: '1000+' as const, label: '1000+', badge: 'Yüksek Stok' },
 ];

@@ -11,7 +11,7 @@ export interface Category {
 }
 
 export type ConsumptionRange = '1-5' | '5-10' | '10-15';
-export type StockRange = '0-50' | '50-100' | '100-150' | '150-200';
+export type StockRange = '0-200' | '200-500' | '500-1000' | '1000+';
 
 export type CustomerSegment =
   | 'Sadık Müşteri'
