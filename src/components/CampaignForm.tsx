@@ -103,6 +103,7 @@ export default function CampaignForm() {
     await new Promise((r) => setTimeout(r, 650));
     setResults(generateCampaignResults(form));
     setLoading(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
